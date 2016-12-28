@@ -2,6 +2,7 @@
     - [Key Concepts and Terminologies](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/1.-Introduction#key-concepts-and-terminologies)
     - [Architecture](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/1.-Introduction#architecture)
     - [Plug-in Lifecycle](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/1.-Introduction#plug-in-lifecycle)
+    - [Components of the Plug-In SDK](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/1.-Introduction#components-of-the-plug-in-sdk)
 - [2. Use the Plug-In SDK](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/2.-Use-the-Plug-in-SDK)
     - [Prerequisites](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/2.-Use-the-Plug-in-SDK#prerequisites)
     - [Getting Started with the SDK](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/2.-Use-the-Plug-in-SDK#getting-started-with-the-sdk)
