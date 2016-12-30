@@ -5,10 +5,10 @@ Development Kit (SDK) to develop your own plug-ins for use with vRealize Code St
 
 To help you integrate your own customized tasks into vRealize Code Stream, this information describes how
 to develop your own plug-ins. It describes the extensibility of the vRealize Code Stream plug-in SDK for
-continuous development and release automation. It shows you how to download and install the plug-in
-SDK, and describes the concepts and procedures to develop your own plug-ins. It describes the tools and
+continuous development and release automation. It shows you how to clone and install the plug-in SDK,
+and describes the concepts and procedures to develop your own plug-ins. It describes the tools and
 examples provided with the plug-in SDK, and provides instructions to develop your own plug-ins for use
-with vRealize Code Stream, including how to write Java code for tiles and user interfaces.
+with vRealize Code Stream, including how to write Java code for tiles and views.
 
 ## Intended Audience
 
@@ -18,7 +18,7 @@ vRealize Code Stream.
 ## VMware Glossary
 
 VMware provides a glossary of terms that might be unfamiliar to you. For definitions of terms as they are
-used in VMware technical documentation, go to [http://www.vmware.com/support/pubs](http://www.vmware.com/support/pubs).
+used in VMware technical documentation, go to [VMware Documentation](http://www.vmware.com/support/pubs).
 
 ## Table of Contents
 
