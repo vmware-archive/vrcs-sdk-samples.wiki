@@ -33,6 +33,7 @@ used in VMware technical documentation, go to [http://www.vmware.com/support/pub
     - [SDK Maven Commands Overview](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/2.-Use-the-Plug-in-SDK#sdk-maven-commands-overview)
 - [3. Develop your own Plug-in](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-your-own-Plug-in)
     - [Create a Plug-in Bundle from Maven Archetype](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-a-plug-in-bundle-from-maven-archetype)
+    - [Create a Plug-in Bundle from Sample](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-a-plug-in-bundle-from-sample)
     - [Plug-in Bundle Directory Structure](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#plug-in-bundle-directory-structure)
     - [Create DataTypes](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-datatypes)
     - [Create Tiles](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-tiles)
