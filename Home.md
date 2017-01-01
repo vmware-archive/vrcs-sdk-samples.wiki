@@ -35,6 +35,7 @@ used in VMware technical documentation, go to [VMware Documentation](http://www.
     - [Create a Plug-in Bundle from Maven Archetype](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-a-plug-in-bundle-from-maven-archetype)
     - [Create a Plug-in Bundle from Sample](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-a-plug-in-bundle-from-sample)
     - [Plug-in Bundle Directory Structure](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#plug-in-bundle-directory-structure)
+    - [Understand bundle.yaml](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-your-own-Plug-in#understand-bundleyaml)
     - [Create DataTypes](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-datatypes)
     - [Create Tiles](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-tiles)
     - [Create Views](https://github.com/vmwaresamples/vrcs-sdk-samples/wiki/3.-Develop-Your-Own-Plug-in#create-views)
